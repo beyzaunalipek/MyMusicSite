@@ -1,0 +1,18 @@
+body {
+    background-color: #f0f8ff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+h1 {
+    color: #ff4500;
+}
+
+#animateBox {
+    width: 100px;
+    height: 100px;
+    background-color: #32cd32;
+    margin: 20px auto;
+    position: relative;
+}
